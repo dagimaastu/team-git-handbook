@@ -58,6 +58,20 @@ Example:
 ```bash
 git branch -d feature/login
 ```
+## 7. Branching Workflow in Team Projects
+
+In a team project, each developer can create a separate branch for their assigned task. For example, one developer may work on a login feature while another works on a registration feature. Both developers can make changes independently without interfering with each other's work.
+
+After completing their tasks, developers push their branches to GitHub and create Pull Requests. Team members review the changes before they are merged into the main branch.
+
+Example commands:
+
+```bash
+git switch -c feature/profile
+git push -u origin feature/profile
+```
+
+This workflow helps teams collaborate, review code, and maintain a stable main branch.
 
 ## Conclusion
 
