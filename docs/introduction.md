@@ -10,3 +10,4 @@ Agile (2001) and later DevOps brought faster, collaborative delivery.
 git log --oneline
 git diff HEAD~1
 ```
+Version control helps teams track these changes.
