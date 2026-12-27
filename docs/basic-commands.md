@@ -10,3 +10,4 @@ Consistent local workflows reduce integration friction across multi-person engin
 
 git status
 git add docs/basic-commands.md
+git diff
