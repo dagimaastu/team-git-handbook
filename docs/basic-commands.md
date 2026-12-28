@@ -1,13 +1,14 @@
-# Basic Git Commands for Professional Practice
+# The Impact of Software on Society, Economy and Environment
+Software runs banking, health care, transport and communication.
+It boosts the economy by automating work and creating new jobs.
+It connects people, but can also threaten privacy and security.
+Failures can be costly or dangerous, such as the Ariane 5 rocket failure in 1996.
+Data centres use much energy, so efficient software helps the environment.
 
-Reliable software engineering depends on reproducible history, clear attribution, and safe collaboration.
-Basic Git commands let teams track changes locally before sharing them with the rest of the project.
-In safety-critical or regulated environments, clean commit boundaries make audits and rollbacks possible.
-Checking repository state frequently prevents accidental edits to protected or release branches.
-Consistent local workflows reduce integration friction across multi-person engineering teams.
+## Example commands
 
-## Example Commands
-
+```bash
 git status
 git add docs/basic-commands.md
-git diff
+
+```
