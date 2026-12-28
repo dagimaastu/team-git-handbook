@@ -12,3 +12,4 @@ git status
 git add docs/basic-commands.md
 
 ```
+Engineers should consider safety from the start of a project.
