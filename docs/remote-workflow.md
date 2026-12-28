@@ -9,3 +9,4 @@ Both aim to protect the public and improve the quality of work.
 ## Example commands
 git remote -v
 git push origin feature/remote-workflow
+Certifications often need to be renewed to stay current.
